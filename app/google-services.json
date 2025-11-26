@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "196333175196",
+    "project_id": "mon-pfe-fc436",
+    "storage_bucket": "mon-pfe-fc436.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:196333175196:android:519d1a8d7faa62d137c859",
+        "android_client_info": {
+          "package_name": "com.example.pfe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpu1loCKAkLMMEdWbCh4D8lnMfhPtj364"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

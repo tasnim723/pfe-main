@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Vous pouvez ajouter les couleurs de validation ici, c'est une bonne pratique -->
+    <color name="vert_valide">#A5D6A7</color>
+    <color name="rouge_invalide">#EF9A9A</color>
+    
+    <!-- App Colors -->
+    <color name="primary_blue">#5E72E4</color>
+    <color name="primary_blue_dark">#4C63D2</color>
+    <color name="primary_blue_light">#8B9EFF</color>
+    <color name="card_background">#F8F9FA</color>
+    <color name="text_primary">#2D3748</color>
+    <color name="text_secondary">#718096</color>
+    <color name="text_tertiary">#A0AEC0</color>
+    
+    <!-- Domain Colors -->
+    <color name="domain_informatique">#4299E1</color>
+    <color name="domain_marketing">#ED64A6</color>
+    <color name="domain_finance">#48BB78</color>
+    <color name="domain_genie">#9F7AEA</color>
+    
+    <!-- Status Colors -->
+    <color name="status_new">#E2E8F0</color>
+    <color name="icon_gray">#CBD5E0</color>
+    <color name="error_red">#EF4444</color>
+</resources>

@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/register"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegisterActivity">
+
+    <!-- Image de fond -->
+    <ImageView
+        android:id="@+id/imageView_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/backgroundimg"
+        android:contentDescription="@string/cd_background_image" />
+
+    <!-- Voile sombre -->
+    <View
+        android:id="@+id/view_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000" />
+
+    <!-- Conteneur scrollable pour le formulaire -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="24dp">
+
+            <!-- Titre -->
+            <TextView
+                android:id="@+id/textView_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Créer un compte"
+                android:textColor="@android:color/white"
+                android:textSize="36sp"
+                android:textStyle="bold" />
+
+            <!-- Carte blanche contenant le formulaire -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_register"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <!-- Sélecteur de rôle -->
+                    <LinearLayout
+                        android:id="@+id/role_selector"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="24dp"
+                        android:background="@drawable/bg_input_field"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/btn_student"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_button_selected"
+                            android:gravity="center"
+                            android:paddingVertical="10dp"
+                            android:text="Étudiant"
+                            android:textColor="@android:color/white" />
+
+                        <TextView
+                            android:id="@+id/btn_company"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@android:color/transparent"
+                            android:gravity="center"
+                            android:paddingVertical="10dp"
+                            android:text="Entreprise"
+                            android:textColor="@android:color/darker_gray" />
+                    </LinearLayout>
+
+                    <!-- Prénom -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Prénom"
+                        android:textColor="@android:color/darker_gray"
+                        android:textSize="14sp" />
+
+                    <EditText
+                        android:id="@+id/editText_firstName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="16dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="Ahmed"
+                        android:inputType="textPersonName"
+                        android:padding="14dp" />
+
+                    <!-- Nom -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Nom"
+                        android:textColor="@android:color/darker_gray"
+                        android:textSize="14sp" />
+
+                    <EditText
+                        android:id="@+id/editText_lastName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="16dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="Ben Ali"
+                        android:inputType="textPersonName"
+                        android:padding="14dp" />
+
+                    <!-- Email -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Email"
+                        android:textColor="@android:color/darker_gray"
+                        android:textSize="14sp" />
+
+                    <EditText
+                        android:id="@+id/editText_email"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="16dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="etudiant@example.com"
+                        android:inputType="textEmailAddress"
+                        android:padding="14dp" />
+
+                    <!-- Téléphone -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Téléphone"
+                        android:textColor="@android:color/darker_gray"
+                        android:textSize="14sp" />
+
+                    <EditText
+                        android:id="@+id/editText_phone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="16dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="+216 XX XXX XXX"
+                        android:inputType="phone"
+                        android:padding="14dp" />
+
+                    <!-- Champs spécifiques aux étudiants -->
+                    <LinearLayout
+                        android:id="@+id/student_fields"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="visible">
+
+                        <!-- Université -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Université"
+                            android:textColor="@android:color/darker_gray"
+                            android:textSize="14sp" />
+
+                        <EditText
+                            android:id="@+id/editText_university"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="16dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="Université de Tunis El Manar"
+                            android:inputType="text"
+                            android:padding="14dp" />
+
+                        <!-- Spécialité -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Spécialité"
+                            android:textColor="@android:color/darker_gray"
+                            android:textSize="14sp" />
+
+                        <EditText
+                            android:id="@+id/editText_specialty"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="16dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="Ingénierie Informatique"
+                            android:inputType="text"
+                            android:padding="14dp" />
+
+                        <!-- Année -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Année"
+                            android:textColor="@android:color/darker_gray"
+                            android:textSize="14sp" />
+
+                        <EditText
+                            android:id="@+id/editText_year"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="16dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="3"
+                            android:inputType="number"
+                            android:padding="14dp" />
+                    </LinearLayout>
+
+                    <!-- Champs spécifiques aux entreprises -->
+                    <LinearLayout
+                        android:id="@+id/company_fields"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <!-- Nom de l'entreprise -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Nom de l'entreprise"
+                            android:textColor="@android:color/darker_gray"
+                            android:textSize="14sp" />
+
+                        <EditText
+                            android:id="@+id/editText_companyName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="16dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="Nom de l'entreprise"
+                            android:inputType="text"
+                            android:padding="14dp" />
+
+                        <!-- Description -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Description"
+                            android:textColor="@android:color/darker_gray"
+                            android:textSize="14sp" />
+
+                        <EditText
+                            android:id="@+id/editText_companyDescription"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="16dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="Description de l'entreprise"
+                            android:inputType="textMultiLine"
+                            android:minLines="3"
+                            android:padding="14dp" />
+
+                        <!-- Localisation -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Localisation"
+                            android:textColor="@android:color/darker_gray"
+                            android:textSize="14sp" />
+
+                        <EditText
+                            android:id="@+id/editText_companyLocation"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="16dp"
+                            android:background="@drawable/bg_input_field"
+                            android:hint="Tunis, Tunisie"
+                            android:inputType="text"
+                            android:padding="14dp" />
+                    </LinearLayout>
+
+                    <!-- Mot de passe -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Mot de passe"
+                        android:textColor="@android:color/darker_gray"
+                        android:textSize="14sp" />
+
+                    <EditText
+                        android:id="@+id/editText_password"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="16dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="••••••••"
+                        android:inputType="textPassword"
+                        android:padding="14dp" />
+
+                    <!-- Confirmation mot de passe -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Confirmer le mot de passe"
+                        android:textColor="@android:color/darker_gray"
+                        android:textSize="14sp" />
+
+                    <EditText
+                        android:id="@+id/editText_confirmPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="24dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="••••••••"
+                        android:inputType="textPassword"
+                        android:padding="14dp" />
+
+                    <!-- Bouton "S'inscrire" -->
+                    <Button
+                        android:id="@+id/button_register"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:background="@drawable/bg_button_selected"
+                        android:paddingVertical="14dp"
+                        android:text="S'inscrire"
+                        android:textAllCaps="false"
+                        android:textColor="@android:color/white"
+                        android:textSize="18sp" />
+
+                    <!-- Lien "Se connecter" -->
+                    <TextView
+                        android:id="@+id/textView_login_link"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:text="Déjà un compte ? Se connecter"
+                        android:textColor="@android:color/darker_gray" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

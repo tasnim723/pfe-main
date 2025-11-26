@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/primary_blue" android:state_checked="true" />
+    <item android:color="@color/text_tertiary" />
+
+    <!-- Add this line -->
+    <color name="error_red">#D32F2F</color>
+
+    <!-- Keep your other existing colors here -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+        <!-- Other colors like purple_200, white, etc. -->
+
+        <!-- Add this line to define the missing color -->
+        <!-- <color name="error_red">#D50000</color> -->
+</selector>
+
